@@ -75,7 +75,7 @@ def url_for(pid, name):
 
 
 def full_caption(post):
-    cap = post.get("caption", "").strip()
+    cap = "\n".join(l.rstrip() for l in post.get("caption", "").strip().splitlines())
     tags = post.get("hashtags", "").strip()
     return f"{cap}\n\n{tags}" if tags else cap
 
@@ -177,6 +177,9 @@ def create_container(uid, pid, post):
                 p.update(media_type="VIDEO", video_url=url_for(pid, name))
             else:
                 p["image_url"] = url_for(pid, name)
+                tags = post.get("user_tags", {}).get(name)
+                if tags:
+                    p["user_tags"] = json.dumps(tags)
             c = api("POST", f"{uid}/media", **p)["id"]
             wait_ready(c, name)
             children.append(c)
