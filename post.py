@@ -167,6 +167,9 @@ def create_container(uid, pid, post):
                       share_to_feed="true")
         if post.get("cover"):
             params["cover_url"] = url_for(pid, post["cover"])
+        tags = post.get("user_tags", {}).get(files[0])
+        if tags:
+            params["user_tags"] = json.dumps(tags)
         cid = api("POST", f"{uid}/media", **params)["id"]
     else:
         children = []

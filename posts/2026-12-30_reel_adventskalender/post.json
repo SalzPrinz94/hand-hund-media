@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-30_reel_adventskalender",
+  "type": "REELS",
+  "publish_at": "2026-12-30T18:30:00+01:00",
+  "media": [
+    "adventskalender_reel.mp4"
+  ],
+  "caption": "just a beanie? nope. 🎄\n\nthis is what i knit from my advent calendar this year: one biggi balaclava that folds up into a beanie, and four tiny charms that moved straight onto the tree.\n\n🧶 advent calendar by @lesfillesducoeur, @fest.netz and @studio.mene  \n🧶 biggi balaclava in kos by sandnes garn  \n🧶 charms: the bonbon, a mistletoe, a tiny sweater and... one that's hiding\n\ndid you spot the missing charm? tell me what it is 👇",
+  "hashtags": "#biggibalaclava #balaclavaknit #adventcalendar #knittedornaments #knittersofinstagram",
+  "approved": false,
+  "published": null,
+  "cover": "adventskalender_reel_cover.jpg",
+  "approved_note": "Medien und Text passen, FINAL FREIGEGEBEN fehlt noch",
+  "user_tags": {
+    "adventskalender_reel.mp4": [
+      {
+        "username": "lesfillesducoeur"
+      },
+      {
+        "username": "fest.netz"
+      },
+      {
+        "username": "studio.mene"
+      }
+    ]
+  }
+}
